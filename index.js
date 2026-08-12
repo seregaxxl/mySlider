@@ -2,7 +2,8 @@ function slider({
     content, nextArrow, prevArrow, currentSlide, 
     wrapper, fill, totalCounter, currentCounter, dotsIndicators, 
     dotIndicator, activeClass
-}) 
+})
+// test commit
 {
     let currentSliderNo = currentSlide,
         offset = 0;
@@ -20,7 +21,6 @@ function slider({
     });
     slidesField.style.display = 'flex';
     slidesField.style.transition = '0.5s all';
-
     slidesWrapper.style.overflow ='hidden';
 
     function total(i) {
